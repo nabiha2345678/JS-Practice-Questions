@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Math Expressions</h1>
+
+    <script>
+
+        // Question 1
+        var num1 = 10;
+        var num2 = 5;
+        var addition = num1 + num2;
+        document.write("<h3>Question 1</h3>");
+        document.write("Addition: " + addition + "<br><br>");
+
+
+        // Question 2
+        var subtraction = num1 - num2;
+        var multiplication = num1 * num2;
+        var division = num1 / num2;
+        var modulus = num1 % num2;
+
+        document.write("<h3>Question 2</h3>");
+        document.write("Subtraction: " + subtraction + "<br>");
+        document.write("Multiplication: " + multiplication + "<br>");
+        document.write("Division: " + division + "<br>");
+        document.write("Modulus: " + modulus + "<br><br>");
+
+
+        // Question 3
+        var value;
+
+        document.write("<h3>Question 3</h3>");
+        document.write("Value after variable declaration is: " + value + "<br>");
+
+        value = 5;
+        document.write("Initial value: " + value + "<br>");
+
+        value++;
+        document.write("Value after increment is: " + value + "<br>");
+
+        value = value + 7;
+        document.write("Value after addition is: " + value + "<br>");
+
+        value--;
+        document.write("Value after decrement is: " + value + "<br>");
+
+        var remainder = value % 3;
+        document.write("The remainder is: " + remainder + "<br><br>");
+
+
+        // Question 4
+        var ticketPrice = 600;
+        var totalTickets = 5;
+        var totalCost = ticketPrice * totalTickets;
+
+        document.write("<h3>Question 4</h3>");
+        document.write("Total cost of 5 tickets: " + totalCost + " PKR<br><br>");
+
+
+        // Question 5
+        var tableNumber = 5;
+
+        document.write("<h3>Question 5 - Multiplication Table</h3>");
+
+        document.write(tableNumber + " x 1 = " + tableNumber * 1 + "<br>");
+        document.write(tableNumber + " x 2 = " + tableNumber * 2 + "<br>");
+        document.write(tableNumber + " x 3 = " + tableNumber * 3 + "<br>");
+        document.write(tableNumber + " x 4 = " + tableNumber * 4 + "<br>");
+        document.write(tableNumber + " x 5 = " + tableNumber * 5 + "<br>");
+        document.write(tableNumber + " x 6 = " + tableNumber * 6 + "<br>");
+        document.write(tableNumber + " x 7 = " + tableNumber * 7 + "<br>");
+        document.write(tableNumber + " x 8 = " + tableNumber * 8 + "<br>");
+        document.write(tableNumber + " x 9 = " + tableNumber * 9 + "<br>");
+        document.write(tableNumber + " x 10 = " + tableNumber * 10 + "<br><br>");
+
+
+        // Question 6
+        var celsius = 25;
+        var fahrenheit = (celsius * 9 / 5) + 32;
+
+        document.write("<h3>Question 6</h3>");
+        document.write(celsius + "°C is " + fahrenheit + "°F<br>");
+
+        var tempF = 77;
+        var tempC = (tempF - 32) * 5 / 9;
+
+        document.write(tempF + "°F is " + tempC + "°C<br><br>");
+
+
+        // Question 7
+        var priceItem1 = 500;
+        var priceItem2 = 300;
+        var quantityItem1 = 2;
+        var quantityItem2 = 3;
+        var shippingCharges = 200;
+
+        var total = (priceItem1 * quantityItem1) +
+            (priceItem2 * quantityItem2) +
+            shippingCharges;
+
+        document.write("<h3>Question 7 - Shopping Cart</h3>");
+        document.write("Item 1 total: " + priceItem1 * quantityItem1 + "<br>");
+        document.write("Item 2 total: " + priceItem2 * quantityItem2 + "<br>");
+        document.write("Shipping charges: " + shippingCharges + "<br>");
+        document.write("Total cost: " + total + "<br><br>");
+
+
+        // Question 8
+        var totalMarks = 500;
+        var obtainedMarks = 425;
+        var percentage = (obtainedMarks / totalMarks) * 100;
+
+        document.write("<h3>Question 8</h3>");
+        document.write("Percentage: " + percentage + "%<br><br>");
+
+
+        // Question 9
+        var dollars = 10;
+        var riyals = 25;
+
+        var totalCurrency = (dollars * 104.80) + (riyals * 28);
+
+        document.write("<h3>Question 9</h3>");
+        document.write("Total currency in PKR: " + totalCurrency + "<br><br>");
+
+
+        // Question 10
+        var number = 10;
+        var result = ((number + 5) * 10) / 2;
+
+        document.write("<h3>Question 10</h3>");
+        document.write("Final result: " + result + "<br><br>");
+
+
+        // Question 11
+        var currentYear = 2026;
+        var birthYear = 2008;
+
+        var age1 = currentYear - birthYear;
+        var age2 = age1 - 1;
+
+        document.write("<h3>Question 11</h3>");
+        document.write("They are either " + age2 + " or " + age1 + " years old.<br><br>");
+
+
+        // Question 12
+        var radius = 5;
+        var pi = 3.142;
+
+        var circumference = 2 * pi * radius;
+        var area = pi * radius * radius;
+
+        document.write("<h3>Question 12</h3>");
+        document.write("The circumference is " + circumference + "<br>");
+        document.write("The area is " + area + "<br><br>");
+
+
+        // Question 13
+        var favoriteSnack = "Chips";
+        var currentAge = 17;
+        var maximumAge = 80;
+        var amountPerDay = 2;
+
+        var totalSnacks = (maximumAge - currentAge) * 365 * amountPerDay;
+
+        document.write("<h3>Question 13</h3>");
+        document.write("You will need " + totalSnacks + " " +
+            favoriteSnack + " to last you until the ripe old age of " +
+            maximumAge);
+
+    </script>
+
+</body>
+
+</html>
